@@ -3292,7 +3292,30 @@ document.addEventListener("click", function(event) {
 @media(max-width:670px){.portfolio-share{justify-content:flex-start;margin-top:22px;flex-wrap:wrap}}
 </style>
 
-<meta name="twitter:image:alt" content="Storytelling científico ilustrado de María Vera"/></head>
+<meta name="twitter:image:alt" content="Storytelling científico ilustrado de María Vera"/><style id="compact-section-heroes">
+/* Keep the editorial spacing, without reserving most of the viewport for empty space. */
+.stories-page .stories-hero,
+.cases-page > .hero,
+.visual-page .visual-hero {
+  min-height: 0;
+  padding-top: clamp(90px, 10vh, 120px);
+}
+@media (max-width: 900px) {
+  .stories-page .stories-hero,
+  .cases-page > .hero,
+  .visual-page .visual-hero {
+    padding-top: 80px;
+  }
+}
+@media (max-width: 700px) {
+  .stories-page .stories-hero,
+  .cases-page > .hero,
+  .visual-page .visual-hero {
+    padding-top: 64px;
+  }
+}
+</style>
+</head>
 <body class="show-stories"><script>document.addEventListener('click', function(e){const a=e.target.closest('header nav a[data-nav]');if(!a || e.button!==0 || e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return; const url=a.getAttribute('href'); if(!url||!url.startsWith('/'))return;e.preventDefault();e.stopImmediatePropagation();window.location.assign(url);},true);</script>
 <a class="skip-link" href="#top">Saltar al contenido</a>
 <div class="shell">

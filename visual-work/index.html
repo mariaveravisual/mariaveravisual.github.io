@@ -3168,6 +3168,29 @@ document.addEventListener("click", function(event) {
   }
 }
 </script>
+<style id="compact-section-heroes">
+/* Keep the editorial spacing, without reserving most of the viewport for empty space. */
+.stories-page .stories-hero,
+.cases-page > .hero,
+.visual-page .visual-hero {
+  min-height: 0;
+  padding-top: clamp(90px, 10vh, 120px);
+}
+@media (max-width: 900px) {
+  .stories-page .stories-hero,
+  .cases-page > .hero,
+  .visual-page .visual-hero {
+    padding-top: 80px;
+  }
+}
+@media (max-width: 700px) {
+  .stories-page .stories-hero,
+  .cases-page > .hero,
+  .visual-page .visual-hero {
+    padding-top: 64px;
+  }
+}
+</style>
 </head><body class="show-visual"><a class="skip-link" href="#visual-work">Skip to content</a><div class="shell"><header>
 <a class="brand" href="/">Maria Vera</a>
 <nav aria-label="Main navigation">
