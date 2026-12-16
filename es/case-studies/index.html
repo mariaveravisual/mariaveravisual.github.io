@@ -3151,7 +3151,30 @@ document.addEventListener("click", function(event) {
 <meta name="twitter:description" content="Casos de estudio independientes de diseño editorial y de información sobre investigación ambiental, conservación marina y bienestar animal."/>
 <meta name="twitter:image" content="https://mariavera.design/assets/image-001-88962888ea57.jpg"/>
 <meta name="twitter:image:alt" content="Composición editorial de Plastic Waste in Fiji"/>
-<link rel="alternate" hreflang="x-default" href="https://mariavera.design/case-studies/"/></head><body class="show-cases"><a class="skip-link" href="#work">Saltar al contenido</a><div class="shell"><header>
+<link rel="alternate" hreflang="x-default" href="https://mariavera.design/case-studies/"/><style id="compact-section-heroes">
+/* Keep the editorial spacing, without reserving most of the viewport for empty space. */
+.stories-page .stories-hero,
+.cases-page > .hero,
+.visual-page .visual-hero {
+  min-height: 0;
+  padding-top: clamp(90px, 10vh, 120px);
+}
+@media (max-width: 900px) {
+  .stories-page .stories-hero,
+  .cases-page > .hero,
+  .visual-page .visual-hero {
+    padding-top: 80px;
+  }
+}
+@media (max-width: 700px) {
+  .stories-page .stories-hero,
+  .cases-page > .hero,
+  .visual-page .visual-hero {
+    padding-top: 64px;
+  }
+}
+</style>
+</head><body class="show-cases"><a class="skip-link" href="#work">Saltar al contenido</a><div class="shell"><header>
 <a class="brand" href="/es/">María Vera</a>
 <nav aria-label="Navegación principal">
 <a data-nav="stories" href="/es/">Historias visuales</a>
