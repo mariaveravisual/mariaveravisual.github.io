@@ -1,0 +1,40 @@
+/* Experience overlay — shared by the English and Spanish About pages. */
+.experience-trigger{display:inline-flex;align-items:center;gap:10px;margin:12px 0 0;padding:0 0 4px;border:0;border-bottom:1px solid currentColor;background:transparent;color:var(--ink);font:inherit;font-size:clamp(17px,1.6vw,23px);letter-spacing:-.025em;cursor:pointer}
+.experience-trigger:hover span{transform:translateX(4px)}.experience-trigger span{display:inline-block;transition:transform .2s ease}
+html.experience-open,html.experience-open body{overflow:hidden}
+.experience-dialog{box-sizing:border-box;position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#fff;color:#171717;overflow:auto;font-family:var(--sans);overscroll-behavior:contain}
+.experience-dialog::backdrop{background:#fff}
+.experience-top{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px var(--pad);background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(23,23,23,.12)}
+.experience-top-label{font-size:12px;letter-spacing:.11em;text-transform:uppercase}
+.experience-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;justify-content:flex-end}
+.experience-download,.experience-close{font:inherit;font-size:13px;color:inherit;background:transparent;border:0;padding:5px 0;cursor:pointer}
+.experience-download{border-bottom:1px solid currentColor}
+.experience-inner{max-width:1350px;margin:0 auto;padding:clamp(48px,6.5vw,100px) var(--pad) 80px}
+.experience-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(32px,6vw,90px);align-items:end;margin-bottom:clamp(38px,5vw,70px)}
+.experience-title{font-family:var(--sans);font-weight:500;font-size:clamp(47px,7vw,96px);letter-spacing:-.055em;line-height:.99;margin:0 0 21px;max-width:800px}
+.experience-role{font-size:clamp(19px,2.1vw,28px);letter-spacing:-.025em;margin:0;line-height:1.3}
+.experience-intro-aside{border-left:1px solid var(--line);padding-left:26px;max-width:430px}
+.experience-intro-aside p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#4b4b47}
+.experience-years{font-size:clamp(24px,3vw,39px);letter-spacing:-.045em;font-weight:500}
+.experience-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,70px);border-top:1px solid var(--line);padding-top:28px}
+.experience-column+.experience-column{border-left:1px solid var(--line);padding-left:clamp(28px,4.5vw,65px)}
+.experience-section-label{margin:0 0 26px;font-size:12px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;line-height:1.5}
+.experience-job{padding:0 0 22px;margin:0 0 24px;border-bottom:1px solid rgba(23,23,23,.12)}
+.experience-job:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.experience-date{font-size:11px;color:#6e7068;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.experience-job h3{font-family:var(--sans);font-weight:500;font-size:clamp(23px,2.4vw,34px);letter-spacing:-.035em;line-height:1.12;margin:0 0 8px}
+.experience-job p{margin:0;font-size:clamp(15px,1.3vw,18px);line-height:1.55;color:#454541}
+.experience-job .experience-company{margin:0 0 8px;font-size:14px;color:#6b7066}
+.experience-figure{margin:24px 0 17px}
+.experience-figure img{display:block;width:100%;height:auto}
+.experience-figure figcaption{font-size:12px;color:#73736c;margin-top:8px}
+.experience-projects{list-style:none;margin:0;padding:0}
+.experience-projects li{border-bottom:1px solid rgba(23,23,23,.12)}
+.experience-projects a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;font-size:16px;line-height:1.4}
+.experience-projects a:hover{text-decoration:underline}
+.experience-footer{border-top:1px solid var(--line);margin-top:clamp(42px,6vw,80px);padding-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.experience-footer .experience-section-label{margin-bottom:12px}
+.experience-footer p{margin:0;font-size:15px;line-height:1.6;color:#454541}
+.experience-dialog :focus-visible,.experience-trigger:focus-visible{outline:2px solid #57664e;outline-offset:5px}
+@media(max-width:760px){.experience-intro,.experience-columns,.experience-footer{grid-template-columns:1fr;gap:30px}.experience-intro-aside{border-left:0;padding-left:0}.experience-column+.experience-column{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:28px}.experience-inner{padding-top:42px}.experience-top{gap:12px;padding:15px var(--pad)}.experience-top-label{font-size:10px}.experience-actions{gap:14px}.experience-download,.experience-close{font-size:12px}.experience-figure img{max-width:600px}}
+@media(prefers-reduced-motion:reduce){.experience-trigger span{transition:none}}
