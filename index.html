@@ -240,7 +240,7 @@
   @media(max-width:600px){
     header{padding-top:16px;padding-bottom:16px}
     nav{font-size:12px}
-    nav a:nth-child(3){display:none}
+    nav a[data-nav="visual"]{display:none}
     .hero{padding-top:70px}
     .section{padding-top:70px;padding-bottom:70px}
   }
@@ -3339,7 +3339,7 @@ let destination=null;const queryCase=params.get("case"), forwarded=params.get("p
 if(Object.prototype.hasOwnProperty.call(routes,queryCase))destination=root+routes[queryCase];
 else if(forwarded){const segments=forwarded.split("/").filter(Boolean);if(segments[0]==="es")segments.shift();const route=segments.join("/")+"/";if(Object.values(routes).includes(route))destination=root+route;}
 else if(location.hash==="#work")destination=root+"case-studies/#work";
-else if(location.hash==="#visual-work"||location.hash==="#visual-projects")destination=root+"visual-work/"+location.hash;
+else if(location.hash==="#visual-work"||location.hash==="#visual-projects")destination=root;
 else if(location.hash==="#about-page")destination=root+"about/";
 if(destination)location.replace(destination);
 })();
@@ -3354,7 +3354,6 @@ if(destination)location.replace(destination);
 <nav aria-label="Main navigation">
 <a data-nav="stories" href="/" aria-current="page">Visual Stories</a>
 <a data-nav="work" href="/case-studies/">Case Studies</a>
-<a data-nav="visual" href="/visual-work/">Visual Work</a>
 <a data-nav="about" href="/about/">About</a>
 <a aria-label="Ver versión en español" class="language-switch" href="/es/" id="languageSwitch"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="9" stroke="currentColor" stroke-width="1.4"></circle><path d="M3.5 12h17M12 3c2.3 2.4 3.5 5.4 3.5 9S14.3 18.6 12 21M12 3c-2.3 2.4-3.5 5.4-3.5 9S9.7 18.6 12 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.4"></path></svg><span>ES</span></a></nav>
 </header>
