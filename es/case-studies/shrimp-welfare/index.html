@@ -3280,6 +3280,18 @@ body{overflow:hidden}
 #shrimpCase{width:min(1200px,calc(100% - 112px));margin-inline:auto;padding-inline:0}
 @media(max-width:850px){#shrimpCase{width:calc(100% - 44px)}}
 </style>
+<style id="case-study-meta-layout">
+/* Match the mortality project's full-width metadata strip. */
+#shrimpCase .shrimp-case-intro{max-width:none}
+#shrimpCase .case-meta-strip{width:100%;max-width:none;grid-template-columns:minmax(0,1.15fr) minmax(0,1.15fr) minmax(0,1fr) minmax(0,.45fr);gap:20px;padding:23px 0 24px;border-block:1px solid var(--line);text-align:left}
+#shrimpCase .case-meta-item{gap:5px;min-width:0}
+#shrimpCase .case-meta-label{font-size:11px;line-height:1.45;letter-spacing:.11em}
+#shrimpCase .case-meta-value{font-size:15px;line-height:1.45;overflow-wrap:break-word}
+#shrimpCase .portfolio-share{max-width:none;gap:0}
+#shrimpCase .portfolio-share-feedback:not(:empty){margin-inline-start:18px}
+@media(max-width:850px){#shrimpCase .case-meta-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#shrimpCase .case-meta-value{font-size:14px}}
+</style>
 </head>
 <body>
 <div class="overlay opened" id="overlay" role="main" aria-labelledby="shrimpCaseTitle">

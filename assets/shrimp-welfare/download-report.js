@@ -30,6 +30,7 @@
       const blob=await getPDF(),url=URL.createObjectURL(blob),link=document.createElement('a');
       link.href=url;link.download=file;document.body.append(link);link.click();link.remove();
       setTimeout(()=>URL.revokeObjectURL(url),60000);if(status)status.textContent=messages[1];
+      try{if(window.umami&&typeof window.umami.track==='function')window.umami.track('shrimp-mortality-pdf-ready',{language:es?'es':'en'});}catch(e){}
     }catch(error){if(status){status.textContent=messages[2];if(!location.pathname.endsWith('shrimp-mortality-report.html')){const fallback=document.createElement('a');fallback.href=a.href;fallback.textContent=es?' Abrir página de descarga.':' Open download page.';status.append(fallback);}}}
     finally{active=false;a.removeAttribute('aria-busy')}
   });
