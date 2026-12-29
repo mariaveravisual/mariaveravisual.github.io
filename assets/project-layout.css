@@ -13,8 +13,8 @@
   box-sizing: border-box;
   width: 100%;
   max-width: none;
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0,28fr) minmax(0,35fr) minmax(0,27fr) minmax(0,10fr);
   align-items: flex-start;
   gap: 20px;
   padding: 23px 0 24px;
@@ -26,12 +26,9 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
-  flex: 0 1 auto;
   min-width: 0;
-  max-width: 44%;
+  max-width: none;
 }
-:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-item:last-child,
-#main > dl.meta > div:last-child { flex: 0 0 auto; }
 :is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-label,
 #main > dl.meta dt {
   font-size: 11px;
