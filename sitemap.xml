@@ -166,4 +166,20 @@
       <image:loc>https://mariavera.design/assets/the-mountain-beneath-01.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://mariavera.design/case-studies/pre-slaughter-mortality/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariavera.design/case-studies/pre-slaughter-mortality/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariavera.design/es/case-studies/pre-slaughter-mortality/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariavera.design/case-studies/pre-slaughter-mortality/" />
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://mariavera.design/assets/shrimp-welfare/report-01.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mariavera.design/es/case-studies/pre-slaughter-mortality/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariavera.design/case-studies/pre-slaughter-mortality/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariavera.design/es/case-studies/pre-slaughter-mortality/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariavera.design/case-studies/pre-slaughter-mortality/" />
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://mariavera.design/assets/shrimp-welfare/report-01.webp</image:loc></image:image>
+  </url>
 </urlset>
