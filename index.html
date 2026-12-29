@@ -3351,8 +3351,10 @@ if(destination)location.replace(destination);
 
 @media(max-width:850px){.stories-page{width:calc(100% - 44px);--pad:0px;}}
 .stories-page .stories-hero > div:first-child{container-type:inline-size;min-width:0;}
-.stories-page .stories-hero h1{font-size:min(126px,13cqw);}
-.stories-page .stories-hero h1 span{display:block;white-space:nowrap;}
+.stories-page .stories-hero h1{font-size:clamp(54px,8vw,126px);}
+@media(max-width:850px){.stories-page .stories-hero h1{font-size:clamp(40px,10vw,70px);}}
+.stories-page .stories-hero h1 span{display:block;white-space:normal;}
+@media(min-width:851px){.stories-page .stories-hero{column-gap:40px;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);}}
 </style>
 </head>
 <body class="show-stories">
