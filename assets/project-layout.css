@@ -1,0 +1,64 @@
+/* Shared editorial measure and project information — case studies and visual stories. */
+:is(#forestCase,#mountainCase) {
+  width: min(1200px, calc(100% - 112px));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+:is(#fijiCase,#darkCase,#shrimpCase) :is(.fiji-case-intro,.dark-case-intro,.shrimp-case-intro) {
+  max-width: none;
+}
+:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-strip,
+#main > dl.meta {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 23px 0 24px;
+  border-block: 1px solid var(--line);
+  text-align: left;
+}
+:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-item,
+#main > dl.meta > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 44%;
+}
+:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-item:last-child,
+#main > dl.meta > div:last-child { flex: 0 0 auto; }
+:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-label,
+#main > dl.meta dt {
+  font-size: 11px;
+  line-height: 1.45;
+  letter-spacing: .11em;
+  margin: 0;
+}
+:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-value,
+#main > dl.meta dd {
+  font-size: 15px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .portfolio-share,
+#main > .portfolio-share { max-width: none; gap: 0; }
+:is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .portfolio-share-feedback:not(:empty),
+#main > .portfolio-share .portfolio-share-feedback:not(:empty) { margin-inline-start: 18px; }
+
+@media (max-width: 850px) {
+  :is(#forestCase,#mountainCase) { width: calc(100% - 44px); }
+  :is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-strip,
+  #main > dl.meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 24px; }
+  :is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-item,
+  #main > dl.meta > div { max-width: none; }
+}
+@media (max-width: 520px) {
+  :is(#fijiCase,#darkCase,#shrimpCase,#forestCase,#mountainCase) .case-meta-value,
+  #main > dl.meta dd { font-size: 14px; }
+}
