@@ -182,4 +182,18 @@
     <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://mariavera.design/assets/shrimp-welfare/report-01.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://mariavera.design/case-studies/shrimp-welfare-series/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariavera.design/case-studies/shrimp-welfare-series/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariavera.design/es/case-studies/shrimp-welfare-series/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariavera.design/case-studies/shrimp-welfare-series/" />
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mariavera.design/es/case-studies/shrimp-welfare-series/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariavera.design/case-studies/shrimp-welfare-series/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariavera.design/es/case-studies/shrimp-welfare-series/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariavera.design/case-studies/shrimp-welfare-series/" />
+    <lastmod>2026-12-29</lastmod>
+  </url>
 </urlset>
