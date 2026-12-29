@@ -3345,6 +3345,15 @@ if(destination)location.replace(destination);
 })();
 </script>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+
+<style>
+.stories-page{box-sizing:border-box;width:min(1200px,calc(100% - 112px));max-width:none;margin-inline:auto;--pad:0px;}
+
+@media(max-width:850px){.stories-page{width:calc(100% - 44px);--pad:0px;}}
+.stories-page .stories-hero > div:first-child{container-type:inline-size;min-width:0;}
+.stories-page .stories-hero h1{font-size:min(126px,13cqw);}
+.stories-page .stories-hero h1 span{display:block;white-space:nowrap;}
+</style>
 </head>
 <body class="show-stories">
 <a class="skip-link" href="/#top">Skip to content</a>
@@ -3360,7 +3369,7 @@ if(destination)location.replace(destination);
 <main id="top">
 <section aria-label="Visual Stories" class="stories-page" id="visual-stories">
 <div class="stories-hero">
-<div><div class="kicker">VISUAL STORIES</div><h1>The story behind the story.</h1></div>
+<div><div class="kicker">VISUAL STORIES</div><h1><span>The story behind</span> <span>the story.</span></h1></div>
 <div class="stories-hero-side"><p>Visual stories inspired by scientific research, nature, cultures and the connections between people and the world around us.</p><a class="scroll-link" href="/#stories-selected">FEATURED STORY <span>↓</span></a></div>
 </div>
 <div aria-hidden="true" class="stories-section-divider"></div>
