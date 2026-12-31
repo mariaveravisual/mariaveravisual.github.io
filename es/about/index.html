@@ -3194,6 +3194,7 @@ document.addEventListener("click", function(event) {
 .about-page{padding-inline:0;}
 @media(max-width:850px){.about-page{width:calc(100% - 44px);--pad:0px;}}
 </style>
+<link rel="stylesheet" href="/assets/ai-approach.css">
 </head><body class="show-about"><div class="shell"><header>
 <a class="brand" href="/es/">María Vera</a>
 <nav aria-label="Navegación principal">
@@ -3278,6 +3279,7 @@ document.addEventListener("click", function(event) {
 <li>OpenArt</li>
 <li>Kling AI</li>
 </ul>
+<button class="ai-approach-trigger" id="ai-approach-trigger" type="button" aria-haspopup="dialog" aria-controls="ai-approach-dialog">Cómo utilizo la IA <span aria-hidden="true">↗</span></button>
 </div>
 <div class="expertise-column">
 <h2>Personalidad</h2>
@@ -3328,4 +3330,6 @@ document.addEventListener("click", function(event) {
 <li><a href="/es/visual-stories/the-mountain-beneath/">The Mountain Beneath<span aria-hidden="true">↗</span></a></li>
 </ul></section></div>
 <div class="experience-footer"><div><h2 class="experience-section-label">Especialidades</h2><p>Diseño editorial · Comunicación de investigación · Storytelling visual · Diseño de información · Dirección creativa · Identidad visual · Sistemas visuales · Data storytelling</p></div><div><h2 class="experience-section-label">Idiomas</h2><p>Español — Nativo<br>Inglés — Competencia profesional</p></div></div></div></dialog>
-<script defer src="/assets/experience-overlay.js"></script></body></html>
+<script defer src="/assets/experience-overlay.js"></script><dialog class="ai-approach-dialog" id="ai-approach-dialog" aria-labelledby="ai-approach-title"><div class="ai-approach-content"><button class="ai-approach-close" type="button" aria-label="Cerrar" autofocus>×</button><h2 class="ai-approach-title" id="ai-approach-title">Un uso consciente de la IA.</h2><p>Integro la IA en mi trabajo como apoyo a la exploración visual, la ilustración, el diseño de información, el desarrollo técnico y la automatización de flujos de trabajo.</p><p>En la comunicación de investigaciones, distingo entre la asistencia creativa y la evidencia científica. El contenido generado por IA no sustituye a las fuentes verificadas, el conocimiento especializado ni el criterio humano.</p><p>Mi enfoque se basa en el rigor, la transparencia y el respeto por el contexto en el que se comunica la información.</p></div></dialog>
+<script defer src="/assets/ai-approach.js"></script>
+</body></html>
