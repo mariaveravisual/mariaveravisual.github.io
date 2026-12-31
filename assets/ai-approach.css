@@ -7,7 +7,7 @@ html.ai-approach-open,html.ai-approach-open body{overflow:hidden}
 .ai-approach-dialog::backdrop{background:rgba(23,23,23,.32)}
 .ai-approach-content{position:relative;padding:clamp(28px,5vw,56px);padding-top:clamp(55px,7vw,72px)}
 .ai-approach-close{position:absolute;top:17px;right:20px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:0;background:transparent;color:inherit;font:inherit;font-size:27px;font-weight:400;line-height:1;cursor:pointer}
-.ai-approach-title{font-family:var(--sans);font-weight:500;font-size:clamp(32px,5vw,48px);letter-spacing:-.045em;line-height:1.06;margin:0 0 26px}
+.ai-approach-title{font-family:var(--sans);font-weight:500;font-size:clamp(32px,5vw,48px);letter-spacing:-.045em;line-height:1.06;text-wrap:balance;margin:0 0 26px}
 .ai-approach-content p{margin:0 0 17px;font-size:16px;line-height:1.6;color:#454541;letter-spacing:-.01em}
 .ai-approach-content p:last-child{margin-bottom:0}
 .ai-approach-dialog :focus-visible,.ai-approach-trigger:focus-visible{outline:2px solid #57664e;outline-offset:4px}
