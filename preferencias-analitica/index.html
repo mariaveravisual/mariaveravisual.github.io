@@ -1,0 +1,19 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Preferencias de analítica · María Vera</title>
+<style>body{margin:0;background:#f6f7fa;color:#192236;font:16px/1.6 system-ui}main{margin:10vh auto;max-width:480px;padding:32px;background:white;border-radius:20px}button{border:none;background:#5045be;color:white;border-radius:10px;font:inherit;padding:12px 18px;cursor:pointer}h1{font-size:25px}small{color:#5b667f}</style>
+<main><b>mariavera.design</b><h1 id="statusText" aria-live="polite">Comprobando preferencias…</h1><button id="action" hidden></button><p id="note"></p><small>Solo afecta a las próximas visitas en este perfil del navegador. Se conserva el historial anterior. No modifica Umami. En incógnito, la preferencia se pierde al cerrar todas las ventanas privadas.</small></main>
+<script>
+const flag='mv-ignore-views'
+function check(value){
+try {
+ if(value===true)localStorage.setItem(flag,'1')
+ if(value===false)localStorage.removeItem(flag)
+ const excluded=localStorage.getItem(flag)==='1'
+ if(typeof value==='boolean'&&excluded!==value)throw Error()
+ statusText.textContent=excluded?'Este navegador está excluido':'Exclusión desactivada'
+ note.textContent=excluded?'Las visitas desde este navegador quedan fuera del panel de María Vera.':'Puedes excluir este navegador sin afectar a otras personas de tu red.'
+ action.hidden=false;action.textContent=excluded?'Volver a incluir este navegador':'Excluir este navegador'
+ action.onclick=()=>check(!excluded)
+}catch{statusText.textContent='No se ha podido comprobar la preferencia';note.textContent='Revisa si el navegador permite guardar datos de mariavera.design.';action.hidden=true}
+}
+check();addEventListener('pageshow',()=>check());addEventListener('storage',()=>check())
+</script></html>
