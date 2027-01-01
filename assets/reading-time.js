@@ -165,3 +165,20 @@
     start();
   }
 })();
+
+// Portfolio analytics: anonymous page events, independent of reading time.
+;(()=>{
+if(!['mariavera.design','www.mariavera.design'].includes(location.hostname)||navigator.globalPrivacyControl||navigator.doNotTrack==='1'||!crypto.randomUUID)return
+const url=new URL('/event','https://mariavera-analytics.mariavera-visual.workers.dev'),path=location.pathname.toLowerCase(),ref=document.referrer?new URL(document.referrer).hostname:'',q=new URLSearchParams(location.search)
+const match=(keys,value)=>{let i=keys.findIndex(k=>value.includes(k));return i<0?keys.length:i}
+const v={id:crypto.randomUUID(),p:({'the-mountain-beneath':5,'pre-slaughter-mortality':6,'shrimp-welfare-series':7,about:8,'':9,'case-studies':10})[path.replace(/^\/es\//,'/').replace(/\/$/,'').split('/').pop()]??match(['shrimp','forest','dark-vessels','fiji'],path),s:!ref?0:ref===location.hostname?5:match(['linkedin.','google.','mail.'],ref)+1,c:match(['candidaturas','voluntariado','linkedin'],q.get('utm_campaign')||''),lang:document.documentElement.lang.startsWith('es')?'ES':'EN',cv:path.includes('/cv'),t:0}
+let start=performance.now(),active=0
+function send(){
+ v.t=Math.min(3600,Math.round((active+(start===null?0:performance.now()-start))/1000))
+ fetch(url,{method:'POST',mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify(v)}).catch(()=>{})
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(start!==null)active+=performance.now()-start;start=null;send()}else start=performance.now()})
+addEventListener('scroll',()=>{if(!v.end&&scrollY+innerHeight>=document.documentElement.scrollHeight*.95){v.end=true;send()}},{passive:true})
+document.addEventListener('click',e=>{const a=e.target.closest('a,button');if(a&&(a.id==="experience-trigger"||a.classList.contains("experience-download")||/\bcv\b|resume|currículum/i.test([a.href,a.id,a.textContent,a.getAttribute('aria-label')].join(' ')))){v.cv=true;if(/\.pdf/i.test(a.href)||a.hasAttribute('download'))v.dl=true;send()}},true)
+send()
+})()
