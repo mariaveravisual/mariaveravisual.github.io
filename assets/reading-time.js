@@ -175,7 +175,7 @@ const v={id:crypto.randomUUID(),p:({'the-mountain-beneath':5,'pre-slaughter-mort
 let start=performance.now(),active=0
 function send(){
  v.t=Math.min(3600,Math.round((active+(start===null?0:performance.now()-start))/1000))
- fetch(url,{method:'POST',mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify(v)}).catch(()=>{})
+ fetch(url,{method:'POST',mode:'no-cors',credentials:'omit',referrerPolicy:'strict-origin',keepalive:true,body:JSON.stringify(v)}).catch(()=>{})
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(start!==null)active+=performance.now()-start;start=null;send()}else start=performance.now()})
 addEventListener('scroll',()=>{if(!v.end&&scrollY+innerHeight>=document.documentElement.scrollHeight*.95){v.end=true;send()}},{passive:true})
